@@ -11,3 +11,4 @@ all located in the parent folder (`./..`):
 | Turnstone | `../turnstone` | Mobile (Expo, Android) |
 | Usage Pulse Mobile | `../usage-pulse-mobile` | Mobile (Expo) |
 | Tmux Companion | `../tmux-companion` | Desktop (Electron) |
+| Message Assistant | `../message-assistant` | Menu bar (Electron) |

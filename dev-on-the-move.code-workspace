@@ -20,6 +20,9 @@
 		},
 		{
 			"path": "../text-lantern"
+		},
+		{
+			"path": "../message-assistant"
 		}
 	],
 	"settings": {}

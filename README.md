@@ -12,9 +12,9 @@
 
 The hub of the [Beecode](https://beecode.rs) tool ecosystem: a set of small, sharply
 focused apps built around one workflow — **developing on the move, with the laptop left
-behind**. The pocket apps are the core of that workflow; a couple of the tools live on
-the laptop too — Tmux Companion to keep tmux sessions ready for the phone to take over,
-and Text Lantern, a desktop app through and through.
+behind**. The pocket apps are the core of that workflow; a few of the tools live on the
+laptop too — Tmux Companion to keep tmux sessions ready for the phone to take over, and
+Text Lantern and Message Assistant, desktop apps through and through.
 
 > This repository is a directory, not a codebase. Each tool lives in its own repo;
 everything open source is public under the
@@ -30,6 +30,7 @@ everything open source is public under the
 | <img src="https://raw.githubusercontent.com/beecode-rs/turnstone/main/resource/app-image/app-icon.png" width="40" alt="Turnstone icon" /><br>**[Turnstone](https://github.com/beecode-rs/turnstone)**<br><sub>Mobile (Expo, Android & iOS)</sub> | Browses and reads files on a remote server over SSH, strictly read-only: file tree, syntax-highlighted code, rendered Markdown and HTML, PDF, remote search, git status and diffs, and live watching of remote changes. |
 | <img src="https://raw.githubusercontent.com/beecode-rs/usage-pulse-mobile/main/resource/expo-icons/icon.png" width="40" alt="Usage Pulse Mobile icon" /><br>**[Usage Pulse Mobile](https://github.com/beecode-rs/usage-pulse-mobile)**<br><sub>Mobile (Expo)</sub> | A read-only companion for Usage Pulse: the same usage and session dashboard on your phone over the VPN, plus local notifications when a session finishes, starts waiting for your input, or a usage warning fires. |
 | <img src="https://raw.githubusercontent.com/beecode-rs/tmux-companion/main/resource/app-icon.png" width="40" alt="Tmux Companion icon" /><br>**[Tmux Companion](https://github.com/beecode-rs/tmux-companion)**<br><sub>Desktop (Electron)</sub> | Manages tmux sessions across the local machine and SSH hosts: auto-numbered sessions, an embedded terminal running your real tmux, and one-click launches into an OS terminal. A desktop app, but a necessary part of the on-the-move workflow: the sessions you set up here are ordinary tmux sessions, ready for Relay to pick up on the phone. |
+| <img src="https://raw.githubusercontent.com/beecode-rs/message-assistant/main/resource/icon.png" width="40" alt="Message Assistant icon" /><br>**[Message Assistant](https://github.com/beecode-rs/message-assistant)**<br><sub>Menu bar (Electron)</sub> | A writing assistant in the menu bar, driven by two global shortcuts: one checks the grammar of the selected text (Serbian or English, detected automatically) and lists structured corrections you can review, edit, and copy; the other answers a question about the selected or copied text in the tone you pick, ready to edit. Works with a language model you configure yourself: Anthropic, Z.ai, or Ollama, on your own machine or network. A desktop app rather than part of the mobile workflow. |
 
 ## The idea: development without the laptop
 

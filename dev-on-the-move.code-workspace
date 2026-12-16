@@ -23,6 +23,9 @@
 		},
 		{
 			"path": "../message-assistant"
+		},
+		{
+			"path": "../message-assistant-web"
 		}
 	],
 	"settings": {}
